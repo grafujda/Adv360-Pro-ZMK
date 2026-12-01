@@ -28,19 +28,11 @@
                 <&macro_press>,
                 <&kp LSHFT>,
                 <&macro_tap>,
-                <&kp N>,
+                <&kp B>,
                 <&macro_release>,
                 <&kp LSHFT>,
                 <&macro_tap>,
-                <&kp T &kp L &kp KP_N0 &kp P &kp S &kp T>,
-                <&macro_press>,
-                <&kp LEFT_SHIFT>,
-                <&macro_tap>,
-                <&kp J>,
-                <&macro_release>,
-                <&kp LEFT_SHIFT>,
-                <&macro_tap>,
-                <&kp P &kp J &kp T &kp LS(M) &kp V &kp K &kp KP_NUMBER_1 &kp KP_NUMBER_2 &kp ENTER>;
+                <&kp L &kp K &kp T &kp N &kp P &kp J &kp N &kp P &kp J &kp P &kp R &kp N2 &kp N0 &kp N2 &kp N6 &kp EXCL &kp ENTER>;
         };
 
         macro_um: macro_um {
@@ -89,31 +81,7 @@
                 <&macro_tap>,
                 <&kp V &kp L &kp A &kp D &kp I &kp S &kp L &kp A &kp V &kp DOT &kp U &kp H &kp E &kp R &kp TAB>,
                 <&macro_tap>,
-                <&kp M>,
-                <&macro_press>,
-                <&kp LSHFT>,
-                <&macro_tap>,
-                <&kp B>,
-                <&macro_release>,
-                <&kp LSHFT>,
-                <&macro_tap>,
-                <&kp KP_NUMBER_4 &kp J &kp A>,
-                <&macro_press>,
-                <&kp LSHFT>,
-                <&macro_tap>,
-                <&kp D>,
-                <&macro_release>,
-                <&kp LSHFT>,
-                <&macro_tap>,
-                <&kp J &kp KP_NUMBER_2 &kp D &kp M>,
-                <&macro_press>,
-                <&kp LSHFT>,
-                <&macro_tap>,
-                <&kp B>,
-                <&macro_release>,
-                <&kp LSHFT>,
-                <&macro_tap>,
-                <&kp KP_NUMBER_1 &kp J &kp B &kp M &kp S &kp ENTER>;
+                <&kp S &kp LS(L) &kp P &kp D &kp M &kp P &kp A &kp B &kp N &kp P &kp P &kp A &kp N &kp B &kp N3 &kp S &kp K &kp A &kp ENTER>;
         };
 
         macro_vm: macro_vm {
@@ -220,7 +188,7 @@
 &kp TAB    &kp Q      &kp W         &kp E      &kp R      &kp T   &kp INSERT                                                  &kp LA(F9)     &kp Y   &kp U          &kp I      &kp O     &kp P      &kp LBKT
 &kp ESC    &kp A      &kp S         &kp D      &lt 2 F    &kp G   &kp RIGHT_GUI  &mo 3     &kp LALT       &kp LGUI   &mo 3    &macro_conemu  &kp H   &lt 2 J        &kp K      &kp L     &kp SEMI   &kp ENTER
 &kp LSHFT  &kp Z      &kp X         &kp C      &kp V      &kp B                            &kp LC(X)      &kp PG_UP                          &kp N   &kp M          &kp COMMA  &kp DOT   &kp FSLH   &kp RSHFT
-&kp LCTRL  &kp GRAVE  &kp APOS      &kp LC(C)  &kp LC(V)          &lt 1 SPACE    &kp BSPC  &kp LC(C)      &kp LC(V)  &kp DEL  &kp SPACE              &kp RIGHT_ALT  &kp CAPS   &kp BSLH  &kp RBKT   &kp RCTRL
+&kp LCTRL  &kp GRAVE  &kp EXCL      &kp LC(C)  &kp LC(V)          &lt 1 SPACE    &kp BSPC  &kp LC(C)      &kp LC(V)  &kp DEL  &kp SPACE              &kp RIGHT_ALT  &mo 2      &kp BSLH  &kp RBKT   &kp RCTRL
             >;
         };
 
