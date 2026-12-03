@@ -32,7 +32,7 @@
                 <&macro_release>,
                 <&kp LSHFT>,
                 <&macro_tap>,
-                <&kp L &kp K &kp T &kp N &kp P &kp J &kp N &kp P &kp J &kp P &kp R &kp N2 &kp N0 &kp N2 &kp N6 &kp EXCL &kp ENTER>;
+                <&kp L &kp K &kp T &kp N &kp P &kp J &kp N &kp P &kp J &kp P &kp R &kp KP_NUMBER_2 &kp KP_NUMBER_0 &kp KP_NUMBER_2 &kp KP_NUMBER_6 &kp LS(DOUBLE_QUOTES) &kp ENTER>;
         };
 
         macro_um: macro_um {
@@ -81,7 +81,7 @@
                 <&macro_tap>,
                 <&kp V &kp L &kp A &kp D &kp I &kp S &kp L &kp A &kp V &kp DOT &kp U &kp H &kp E &kp R &kp TAB>,
                 <&macro_tap>,
-                <&kp S &kp LS(L) &kp P &kp D &kp M &kp P &kp A &kp B &kp N &kp P &kp P &kp A &kp N &kp B &kp N3 &kp S &kp K &kp A &kp ENTER>;
+                <&kp S &kp LS(L) &kp P &kp D &kp M &kp P &kp A &kp B &kp N &kp P &kp P &kp A &kp N &kp B &kp KP_NUMBER_3 &kp S &kp K &kp A &kp ENTER>;
         };
 
         macro_vm: macro_vm {
